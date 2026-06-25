@@ -2,6 +2,8 @@
 
 Reference plugin desk for the Noltbook Plugin Foundation.
 
+This repo is intentionally small so plugin developers can inspect the full flow quickly.
+
 `%noltbook-lab` is intentionally small. It shows the minimum shape an Urbit app needs in order to appear inside Noltbook, open from the Apps tab, contribute an entry to the note artifact menu, publish an interactive app artifact, and communicate through Noltbook's iframe bridge.
 
 This is not a product app. It is a developer-facing example for app/plugin authors.
